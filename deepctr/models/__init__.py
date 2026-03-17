@@ -5,6 +5,7 @@ from .dcn import DCN
 from .dcnmix import DCNMix
 from .deepfefm import DeepFEFM
 from .deepfm import DeepFM
+from .deepfm_weight import DeepFMWeight, get_duration_weighted_binary_crossentropy, predict_logit
 from .difm import DIFM
 from .fgcnn import FGCNN
 from .fibinet import FiBiNET
@@ -22,6 +23,6 @@ from .wdl import WDL
 from .xdeepfm import xDeepFM
 from .edcn import EDCN
 
-__all__ = ["AFM", "CCPM", "DCN", "IFM", "DIFM", "DCNMix", "MLR", "DeepFM", "MLR", "NFM", "DIN", "DIEN", "FNN", "PNN",
+__all__ = ["AFM", "CCPM", "DCN", "IFM", "DIFM", "DCNMix", "MLR", "DeepFM", "DeepFMWeight", "MLR", "NFM", "DIN", "DIEN", "FNN", "PNN",
            "WDL", "xDeepFM", "AutoInt", "ONN", "FGCNN", "DSIN", "FiBiNET", 'FLEN', "FwFM", "BST", "DeepFEFM",
-           "SharedBottom", "ESMM", "MMOE", "PLE", 'EDCN']
+           "SharedBottom", "ESMM", "MMOE", "PLE", 'EDCN', "get_duration_weighted_binary_crossentropy", "predict_logit"]
